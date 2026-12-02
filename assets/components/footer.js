@@ -11,7 +11,7 @@ class Footer extends HTMLElement {
                   <a href="https://www.instagram.com/studioszest/" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="assets/images/icons.svg#instagram"/></svg>Instagram</a>
                   <a href="https://www.facebook.com/studioszest" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="assets/images/icons.svg#facebook"/></svg>Facebook</a>
                   <a href="https://assetstore.unity.com/publishers/51920" target="_blank" rel="noopener noreferrer">Asset Store</a>
-                  <a href="mailto:studioszest@gmail.com">studioszest@gmail.com</a>
+                  <a href="mailto:hello@zeststudios.net">hello@zeststudios.net</a>
               </div>
           </div>
       </footer>`;

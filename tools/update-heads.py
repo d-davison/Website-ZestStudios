@@ -49,7 +49,7 @@ ORG = {
     "@context": "https://schema.org",
     "@graph": [
         {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Zest Studios", "url": f"{SITE}/",
-         "logo": f"{SITE}/assets/images/favicon.png", "email": "studioszest@gmail.com",
+         "logo": f"{SITE}/assets/images/favicon.png", "email": "hello@zeststudios.net",
          "sameAs": ["https://twitter.com/studioszest", "https://www.instagram.com/studioszest/",
                     "https://www.facebook.com/studioszest", "https://assetstore.unity.com/publishers/51920"]},
         {"@type": "WebSite", "name": "Zest Studios", "url": f"{SITE}/", "publisher": {"@id": f"{SITE}/#org"}},
